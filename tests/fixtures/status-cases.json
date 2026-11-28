@@ -1,0 +1,121 @@
+[
+  {
+    "name": "canonical",
+    "content": "## 11. Implementation Status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": true
+  },
+  {
+    "name": "wrong-number",
+    "content": "## 9. Implementation Status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": false,
+    "isToday": false
+  },
+  {
+    "name": "date-outside",
+    "content": "Last Updated: {today}\n## 11. Implementation Status\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": false
+  },
+  {
+    "name": "lowercase",
+    "content": "## 11. implementation status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": true
+  },
+  {
+    "name": "custom-number",
+    "content": "## 7. Implementation Status (Last Updated: {today})\n",
+    "number": 7,
+    "hasSection": true,
+    "isToday": true
+  },
+  {
+    "name": "fenced",
+    "content": "```markdown\n## 11. Implementation Status (Last Updated: {today})\n```\n",
+    "number": 11,
+    "hasSection": false,
+    "isToday": false
+  },
+  {
+    "name": "duplicate",
+    "content": "## 11. Implementation Status (Last Updated: {today})\n## 11. Implementation Status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": false,
+    "isToday": false
+  },
+  {
+    "name": "stale",
+    "content": "## 11. Implementation Status (Last Updated: 2000-01-01)\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": false
+  },
+  {
+    "name": "body-date",
+    "content": "## 11. Implementation Status\nLast Updated: {today}\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": false
+  },
+  {
+    "name": "crlf",
+    "content": "## 11. Implementation Status (Last Updated: {today})\r\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": true
+  },
+  {
+    "name": "prefix",
+    "content": "## \ud83d\udcca 11. Implementation Status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": true
+  },
+  {
+    "name": "section-prefix",
+    "content": "## Section 11: Implementation Status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": true
+  },
+  {
+    "name": "invalid-calendar-date",
+    "content": "## 11. Implementation Status (Last Updated: 2026-02-30)\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": false
+  },
+  {
+    "name": "duplicate-dates",
+    "content": "## 11. Implementation Status (Last Updated: {today}) (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": false
+  },
+  {
+    "name": "tilde-fence-and-real-heading",
+    "content": "~~~md\n## 11. Implementation Status (Last Updated: 2000-01-01)\n~~~\n## 11. Implementation Status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": true,
+    "isToday": true
+  },
+  {
+    "name": "wrong-heading-level",
+    "content": "### 11. Implementation Status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": false,
+    "isToday": false
+  },
+  {
+    "name": "heading-prefix-continuation",
+    "content": "prefix ## 11. Implementation Status (Last Updated: {today})\n",
+    "number": 11,
+    "hasSection": false,
+    "isToday": false
+  }
+]

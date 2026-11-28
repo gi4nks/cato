@@ -1,0 +1,31 @@
+{
+  "projectName": "my-project",
+  "documentation": {
+    "primary": "AGENTS.md",
+    "secondary": "GEMINI.md",
+    "additional": [],
+    "enforceSection": 11
+  },
+  "sectionMapping": {
+    "newFeature": {
+      "sections": [2, 3, 4],
+      "description": "New feature additions (components, APIs, commands)"
+    },
+    "aiStrategy": {
+      "sections": [6],
+      "description": "Changes to AI behavior, prompting, or model configuration"
+    },
+    "uiChange": {
+      "sections": [5],
+      "description": "UI/UX modifications or new interface elements"
+    },
+    "toolCommand": {
+      "sections": [8],
+      "description": "New or modified CLI commands, scripts, or tools"
+    },
+    "architecture": {
+      "sections": [9],
+      "description": "Architectural decisions, patterns, or structural changes"
+    }
+  }
+}
